@@ -18,8 +18,8 @@ Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2
 Não vi os livros de igreja. As três listas acima só mostraram registro civil.
 
 ## Cuidados daqui
-- **Manoel Emídio só virou município em 1963**, separado de Bertolínia. Antes era o povoado de Canabrava do Félix ([dados do IBGE, reproduzidos aqui](https://www.cidadesdomeubrasil.com.br/pi/manoel_emidio)).
-- **Bertolínia se chamou Aparecida até 30/12/1943** ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/piaui/bertolinia.pdf)). Procure com os dois nomes. As duas datas foram lidas em 27/12/2026 no trecho que a busca mostrou, e não na página inteira.
+- **Manoel Emídio só virou município em 1963**, separado de Bertolínia. Antes era o povoado de Canabrava do Félix ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/piaui/manoelemidio.pdf)).
+- **Bertolínia se chamou Aparecida até 30/12/1943** ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/piaui/bertolinia.pdf)). Procure com os dois nomes. Conferimos as duas datas nas fichas em 27/12/2026.
 - **Rótulo com data errada em Jerumenha.** O grupo 005378727 está no catálogo como casamentos de setembro de 1945 a março de 1946, mas os casamentos com data que vi no índice são de 1901 a 1905. Não conferi na imagem.
 - A lista mostra só o que está ligado àquele lugar. Pode haver livro guardado com o nome de uma cidade vizinha, que não olhei.
 
