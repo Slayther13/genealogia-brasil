@@ -1,6 +1,6 @@
 # Alagoas
 
-Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2026. Guia curto: cobre os livros de igreja de Viçosa e de Capela. As partes de Quebrangulo, de Limoeiro de Anadia e do Arquivo Público são de [Lucasilva999](https://github.com/Lucasilva999), dezembro de 2026. Outras fontes do estado, mandadas por outras pessoas, estão na [lista](lista.md#acrescentadas-por-quem-usa): cartórios de Água Branca e de Pão de Açúcar e o catálogo do Arquivo Público.
+Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2026. Guia curto: cobre os livros de igreja de Viçosa e de Capela e o cartório de Viçosa. As partes de Quebrangulo, de Limoeiro de Anadia e do Arquivo Público são de [Lucasilva999](https://github.com/Lucasilva999), dezembro de 2026. Outras fontes do estado, mandadas por outras pessoas, estão na [lista](lista.md#acrescentadas-por-quem-usa): cartórios de Água Branca e de Pão de Açúcar e o catálogo do Arquivo Público.
 
 ## Pela internet
 
